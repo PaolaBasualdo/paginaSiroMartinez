@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Siro Martinez | Portfolio Desarrollador & Videojuegos</title>
+    <meta name="description" content="Portfolio profesional de desarrollo de software, videojuegos y sitios web. Mira mis proyectos, habilidades y contacto.">
+
+    <!-- Tipografias -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">SirTek<span>.dev</span></a>
+            <ul class="nav-menu">
+                <li><a href="#about">Sobre mí</a></li>
+                <li><a href="#skills">Habilidades</a></li>
+                <li><a href="#juegos">Juegos</a></li>
+                <li><a href="#web">Web</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+            <button id="theme-toggle" class="btn sm pink" aria-label="Cambiar tema">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- SECCIÓN PRINCIPAL / HERO -->
+        <section id="hero">
+            <div class="av ph">ST</div>
+
+            <h1>Siro Martinez</h1>
+            <p class="tag">Desarrollador de Software & Videojuegos Indie</p>
+            <p class="hero-subtext">Especializado en crear experiencias interactivas, juegos adictivos, aplicaciones y páginas web modernas.</p>
+
+            <div class="hero-actions">
+                <a href="#juegos" class="btn">Ver Proyectos</a>
+                <a href="#contact" class="btn pink">Contactar</a>
+            </div>
+        </section>
+
+        <!-- SOBRE MÍ -->
+        <section id="about">
+            <h2>Sobre Mí</h2>
+            <div class="about-grid">
+                <!-- FOTO: guardala en img/foto.jpg (o cambiá el src). Si no existe, se muestra un recuadro con tus iniciales. -->
+                <img class="about-photo" src="img/foto.jpg" alt="Foto de Siro Martinez" loading="lazy"
+                     onerror="this.outerHTML='<div class=\'about-photo ph\' role=\'img\' aria-label=\'Siro Martinez\'>ST</div>'">
+                <div class="about-text">
+            <p>
+                ¡Hola! Soy un apasionado desarrollador focalizado en el desarrollo de videojuegos y programación web.
+                Me encanta transformar ideas abstractas en experiencias dinámicas, interactivas y divertidas.
+                ¡Me apasiona el arte! Tengo experiencia con el desarrollo de sprites pixel art, música y diseño de niveles.
+                    </p>
+                    <p>
+                Tengo experiencia trabajando con motores de desarrollo, lógica de programación, optimización y diseño de interfaces modernas.
+                También desarrollo sitios web para instituciones y proyectos con datos reales, como una herramienta de visualización
+                construida para un desafío de la NASA.
+                    </p>
+        
+                </div>
+            </div>
+        </section>
+
+        <!-- HABILIDADES TÉCNICAS -->
+        <section id="skills">
+            <h2>Habilidades Técnicas</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3><i class="fas fa-gamepad"></i> Desarrollo de Juegos</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Unity</span>
+                        <span class="skill-tag">Godot</span>
+                        <span class="skill-tag">C#</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">Pixel Art</span>
+                        <span class="skill-tag">Game Design</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Desarrollo Web</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">HTML / CSS</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Netlify</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-globe-americas"></i> Datos & Visualización</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">NASA FIRMS</span>
+                        <span class="skill-tag">Apache ECharts</span>
+                        <span class="skill-tag">three.js</span>
+                        <span class="skill-tag">globe.gl</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-tools"></i> Herramientas</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git & GitHub</span>
+                        <span class="skill-tag">Itch.io</span>
+                        <span class="skill-tag">Blender</span>
+                        <span class="skill-tag">Photoshop</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- VIDEOJUEGOS -->
+        <section id="juegos">
+            <h2>Videojuegos</h2>
+            <p class="section-desc">Mis juegos publicados en Itch.io.</p>
+            <div class="grid">
+
+                <!-- Ecos -->
+                <article class="card">
+                    <img src="img/1.png" alt="Captura de Ecos" class="im" loading="lazy">
+                    <div class="bd">
+                        <h3>Ecos</h3>
+                        <p>Juego de plataformas en 2D desarrollado para PC. Incluye mecánicas de plataformeo y banda sonora original.</p>
+                        <div class="card-tags">
+                            <span class="tag-sm">Unity</span>
+                            <span class="tag-sm">C#</span>
+                            <span class="tag-sm">Pixel art</span>
+                        </div>
+                        <div class="card-buttons">
+                            <a class="btn pink sm" target="_blank" rel="noopener" href="https://sirtek.itch.io/ecos">Jugar demo en Itch.io <i class="fas fa-external-link-alt"></i></a>
+                            <a class="btn sm" href="ecos.html">Ver más</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- HexBeat -->
+                <article class="card">
+                    <div class="im-ph" role="img" aria-label="HexBeat">HexBeat</div>
+                    <div class="bd">
+                        <h3>HexBeat</h3>
+                        <p>Juego web con estética neón.</p>
+                        <div class="card-tags">
+                            <span class="tag-sm">HTML</span>
+                            <span class="tag-sm">CSS</span>
+                            <span class="tag-sm">JavaScript</span>
+                            <span class="tag-sm">Neón</span>
+                        </div>
+                        <div class="card-buttons">
+                            <a class="btn pink sm" target="_blank" rel="noopener" href="https://sirtek.itch.io/hexbeat">Ver demo <i class="fas fa-external-link-alt"></i></a>
+                            <a class="btn sm" href="hexbeat.html">Ver más</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Próximo proyecto -->
+                <article class="card">
+                    <div class="im-ph" role="img" aria-label="Próximamente">¿?</div>
+                    <div class="bd">
+                        <h3>Próximamente</h3>
+                        <p>Un nuevo proyecto está en camino. Seguí mi perfil de Itch.io para enterarte cuando salga.</p>
+                        <div class="card-tags">
+                            <span class="tag-sm">Unity</span>
+                            <span class="tag-sm">C#</span>
+                        </div>
+                        <div class="card-buttons">
+                            <a class="btn pink sm" target="_blank" rel="noopener" href="https://sirtek.itch.io/">Ver perfil <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- PROYECTOS WEB -->
+        <section id="web">
+            <h2>Proyectos Web</h2>
+            <p class="section-desc">Sitios y herramientas online que diseñé y desarrollé.</p>
+            <div class="grid">
+
+                <!-- FireSync -->
+                <article class="card">
+                    <div class="im-wrap">
+                        <img src="https://firesync.space/og.png" alt="FireSync, calendario armonizado de incendios" class="im" loading="lazy">
+                        <span class="badge">NASA Challenge</span>
+                    </div>
+                    <div class="bd">
+                        <h3>FireSync</h3>
+                        <p>Herramienta creada para una competencia de la NASA. Unifica 25 años de detecciones de incendios de MODIS y VIIRS (NASA FIRMS) en un calendario consistente para cualquier país, provincia o estado, e indica si el mes actual es anormal. Incluye globo 3D, análisis por región o radio, validación y exportación de datos (CSV, PNG, JSON). Disponible en español e inglés.</p>
+                        <div class="card-tags">
+                            <span class="tag-sm">JavaScript</span>
+                            <span class="tag-sm">NASA FIRMS</span>
+                            <span class="tag-sm">three.js</span>
+                            <span class="tag-sm">ECharts</span>
+                        </div>
+                        <div class="card-buttons">
+                            <a class="btn pink sm" target="_blank" rel="noopener" href="https://www.firesync.space/">Abrir FireSync <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Guía para seguir estudiando -->
+                <article class="card">
+                    <div class="im-wrap">
+                        <img src="https://guia-para-seguir-estudiando.netlify.app/img/campus-1.jpg" alt="Campus universitario" class="im" loading="lazy">
+                        <span class="badge pink">Proyecto social</span>
+                    </div>
+                    <div class="bd">
+                        <h3>Guía para seguir estudiando</h3>
+                        <p>Sitio colaborativo para quienes terminan el secundario: universidades, carreras con buscador y filtros, educación a distancia, inscripciones, documentación, becas y jornadas de puertas abiertas. Cualquiera puede sumar su aporte.</p>
+                        <div class="card-tags">
+                            <span class="tag-sm">HTML</span>
+                            <span class="tag-sm">CSS</span>
+                            <span class="tag-sm">JavaScript</span>
+                            <span class="tag-sm">Netlify</span>
+                        </div>
+                        <div class="card-buttons">
+                            <a class="btn pink sm" target="_blank" rel="noopener" href="https://guia-para-seguir-estudiando.netlify.app">Visitar sitio <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PinkStyle -->
+                <article class="card">
+                    <div class="im-wrap">
+                        <img src="https://centrodecapacitacionespinkstyle.netlify.app/img/uni.jpeg" alt="Centro de Capacitaciones PinkStyle" class="im" loading="lazy">
+                        <span class="badge">Cliente</span>
+                    </div>
+                    <div class="bd">
+                        <h3>PinkStyle</h3>
+                        <p>Sitio web para un centro de capacitaciones en estética de Embalse, Córdoba. Presenta los cursos (pestañas, manicuría, masoterapia, depilación, maquillaje y más), el equipo docente, el directorio de egresadas, opiniones, ubicación y contacto directo por WhatsApp e Instagram.</p>
+                        <div class="card-tags">
+                            <span class="tag-sm">HTML</span>
+                            <span class="tag-sm">CSS</span>
+                            <span class="tag-sm">JavaScript</span>
+                            <span class="tag-sm">Netlify</span>
+                        </div>
+                        <div class="card-buttons">
+                            <a class="btn pink sm" target="_blank" rel="noopener" href="https://centrodecapacitacionespinkstyle.netlify.app/">Visitar sitio <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ENLACES A OTRAS REDES -->
+        <section id="links">
+            <h2>Mis Redes & Perfiles</h2>
+            <div class="links">
+                <a class="btn" target="_blank" rel="noopener" href="https://github.com"><i class="fab fa-github"></i> GitHub</a>
+                <a class="btn pink" target="_blank" rel="noopener" href="https://sirtek.itch.io/"><i class="fab fa-itch-io"></i> Itch.io</a>
+            </div>
+        </section>
+
+        <!-- CONTACTO -->
+        <section id="contact">
+            <h2>Contacto</h2>
+            <div class="contact-box">
+                <h3 class="contact-title">¿Querés una página web o un juego?</h3>
+                <p class="contact-desc">Desarrollo sitios web a medida y videojuegos. Contame tu idea y vemos cómo hacerla realidad.</p>
+
+                <div class="contact-actions">
+                    <!-- CAMBIÁ tus datos reales: número de WhatsApp (con código de país, sin + ni espacios), mail e Instagram -->
+                    <a class="btn pink" target="_blank" rel="noopener" href="https://wa.me/549XXXXXXXXXX?text=Hola%20Siro%2C%20me%20interesa%20un%20proyecto"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                    <a class="btn" href="mailto:tuemail@ejemplo.com"><i class="fas fa-envelope"></i> tuemail@ejemplo.com</a>
+                    <a class="btn" target="_blank" rel="noopener" href="https://instagram.com/tuusuario"><i class="fab fa-instagram"></i> Instagram</a>
+                </div>
+
+                <p class="contact-or"><span>o escribime desde acá</span></p>
+
+                <form class="contact-form" action="https://formspree.io/f/tu-form-id" method="POST">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Tu Nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Tu Correo Electrónico" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" placeholder="Contame qué necesitás: ¿una web, un juego, otra cosa?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn pink">Enviar Mensaje <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </section>
+
+        <footer>
+            <p>◢ Hecho con estilo | © 2026 Siro Martinez ◣</p>
+        </footer>
+    </main>
+
+    <script>
+        const themeBtn = document.getElementById('theme-toggle');
+        const icon = themeBtn.querySelector('i');
+
+        function applyTheme(theme) {
+            document.documentElement.setAttribute('data-theme', theme);
+            icon.className = theme === 'dark' ? 'fas fa-moon' : 'fas fa-sun';
+            try { localStorage.setItem('theme', theme); } catch (e) {}
+        }
+
+        try {
+            const saved = localStorage.getItem('theme');
+            if (saved === 'dark' || saved === 'light') applyTheme(saved);
+        } catch (e) {}
+
+        themeBtn.addEventListener('click', () => {
+            const current = document.documentElement.getAttribute('data-theme');
+            applyTheme(current === 'dark' ? 'light' : 'dark');
+        });
+    </script>
+</body>
+</html>

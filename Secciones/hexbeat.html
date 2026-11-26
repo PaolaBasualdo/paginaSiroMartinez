@@ -1,0 +1,17 @@
+<link rel="stylesheet" href="styles.css">
+
+
+
+<script>
+    const themeBtn = document.getElementById('theme-toggle');
+    const icon = themeBtn.querySelector('i');
+        
+    themeBtn.addEventListener('click', () => {
+        const currentTheme = document.documentElement.getAttribute('data-theme');
+        const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', newTheme);
+           
+        icon.className = newTheme === 'dark' ? 'fas fa-moon' : 'fas fa-sun';
+    });
+</script>
+ 

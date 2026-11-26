@@ -1,0 +1,94 @@
+
+/* --- PÁGINAS DE JUEGO: hero, imagen principal, galería --- */
+.game-hero {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 32px;
+    align-items: center;
+    padding: 30px 0 10px;
+}
+
+.game-hero p { color: var(--mut); margin: 16px 0; }
+
+.game-shot {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: contain;
+    border: 2px solid var(--cyan);
+    border-radius: 14px;
+    background: var(--card);
+    box-shadow: 0 0 18px rgba(24, 240, 255, 0.35), 0 0 46px rgba(255, 43, 214, 0.2);
+}
+
+.pixel { image-rendering: pixelated; }
+
+.game-shot.ph {
+    display: grid;
+    place-items: center;
+    font: 800 1.8rem 'Orbitron', sans-serif;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--cyan);
+    text-shadow: 0 0 12px var(--cyan);
+    background: linear-gradient(135deg, rgba(255, 43, 214, 0.18), rgba(24, 240, 255, 0.12)), var(--card);
+}
+
+.feature-list { color: var(--mut); padding-left: 20px; max-width: 75ch; }
+.feature-list strong { color: var(--fg); }
+
+.back-link { margin-top: 28px; }
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 18px;
+}
+
+.gallery figure { margin: 0; }
+.gallery a { display: block; }
+
+.gallery img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    display: block;
+    border: 1px solid var(--cyan);
+    border-radius: 12px;
+    background: var(--card);
+    box-shadow: 0 0 12px rgba(24, 240, 255, 0.25);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.gallery figure:nth-child(even) img {
+    border-color: var(--pink);
+    box-shadow: 0 0 12px rgba(255, 43, 214, 0.25);
+}
+
+.gallery img:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 24px var(--cyan);
+}
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    display: none;
+    place-items: center;
+    padding: 20px;
+    background: rgba(7, 6, 15, 0.92);
+    cursor: zoom-out;
+}
+
+.lightbox.open { display: grid; }
+
+.lightbox img {
+    max-width: 100%;
+    max-height: 100%;
+    border-radius: 10px;
+    box-shadow: 0 0 30px var(--cyan);
+}
+
+@media (max-width: 760px) {
+    .game-hero { grid-template-columns: 1fr; }
+}

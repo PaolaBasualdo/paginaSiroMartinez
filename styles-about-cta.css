@@ -1,0 +1,79 @@
+
+/* --- SOBRE MÍ con foto --- */
+.about-grid {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    gap: 32px;
+    align-items: start;
+}
+
+.about-photo {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border: 3px solid var(--cyan);
+    border-radius: 16px;
+    background: var(--card);
+    box-shadow: 0 0 18px var(--cyan), 0 0 46px rgba(255, 43, 214, 0.35);
+}
+
+.about-photo.ph {
+    display: grid;
+    place-items: center;
+    font: 800 3.5rem 'Orbitron', sans-serif;
+    color: var(--cyan);
+}
+
+.about-text p:first-child { margin-top: 0; }
+
+/* --- CONTACTO UNIFICADO --- */
+.contact-box {
+    padding: 32px 28px;
+    background: var(--card);
+    border: 2px solid var(--pink);
+    border-radius: 16px;
+    box-shadow: 0 0 20px rgba(255, 43, 214, 0.35), 0 0 60px rgba(24, 240, 255, 0.15);
+}
+
+.contact-title {
+    font-size: 1.3rem;
+    color: var(--fg);
+    margin-bottom: 10px;
+}
+
+.contact-box .contact-desc {
+    color: var(--mut);
+    max-width: 60ch;
+    margin: 0 0 22px;
+}
+
+.contact-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.contact-or {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 28px 0 20px;
+    color: var(--mut);
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.contact-or::before, .contact-or::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--mut);
+    opacity: 0.4;
+}
+
+@media (max-width: 700px) {
+    .about-grid { grid-template-columns: 1fr; }
+    .about-photo { max-width: 220px; margin: 0 auto; }
+    .contact-box { padding: 24px 18px; }
+}

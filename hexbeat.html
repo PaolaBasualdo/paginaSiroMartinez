@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>HexBeat | Siro Martinez</title>
+    <meta name="description" content="HexBeat: juego web con estética neón creado con HTML, CSS y JavaScript. Jugalo en Itch.io.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html#hero" class="nav-logo">SirTek<span>.dev</span></a>
+            <ul class="nav-menu">
+                <li><a href="../index.html#about">Sobre mí</a></li>
+                <li><a href="../index.html#juegos">Juegos</a></li>
+                <li><a href="../index.html#web">Web</a></li>
+                <li><a href="../index.html#contact">Contacto</a></li>
+            </ul>
+            <button id="theme-toggle" class="btn sm pink" aria-label="Cambiar tema">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <main class="container">
+
+        <section class="game-hero">
+            <div>
+                <h1>HexBeat</h1>
+                <p>Juego web con estética neón, hecho con tecnologías web y pensado para jugarse directo desde el navegador.</p>
+                <div class="card-tags">
+                    <span class="tag-sm">HTML</span>
+                    <span class="tag-sm">CSS</span>
+                    <span class="tag-sm">JavaScript</span>
+                    <span class="tag-sm">Neón</span>
+                </div>
+                <div class="hero-actions">
+                    <a class="btn pink" target="_blank" rel="noopener" href="https://sirtek.itch.io/hexbeat">Jugar en Itch.io <i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            <!-- IMAGEN PRINCIPAL: guardala en img/hexbeat.png (o cambiá el src). Si no existe, se muestra un recuadro con el nombre. -->
+            <img class="game-shot" src="../img/hexbeat.png" alt="Captura de HexBeat"
+                 onerror="this.outerHTML='<div class=\'game-shot ph\' role=\'img\' aria-label=\'HexBeat\'>HexBeat</div>'">
+        </section>
+
+        <section>
+            <h2>Sobre el juego</h2>
+            <p class="section-desc">
+                HexBeat es un juego web con una estética de luces de neón, desarrollado con HTML, CSS y JavaScript.
+                Se juega en el navegador, sin instalar nada.
+            </p>
+        </section>
+
+        <section id="gallery-section">
+            <h2>Capturas</h2>
+            <!-- GALERÍA: guardá las imágenes en img/ como hexbeat-1.png, hexbeat-2.png, etc.
+                 Las que no existan se ocultan solas. Para sumar más, copiá una línea <figure> y cambiá el número. -->
+            <div class="gallery">
+                <figure><a href="../img/hexbeat-1.png"><img src="../img/hexbeat-1.png" alt="Captura de HexBeat 1" loading="lazy" onerror="this.closest('figure').remove()"></a></figure>
+                <figure><a href="../img/hexbeat-2.png"><img src="../img/hexbeat-2.png" alt="Captura de HexBeat 2" loading="lazy" onerror="this.closest('figure').remove()"></a></figure>
+                <figure><a href="../img/hexbeat-3.png"><img src="../img/hexbeat-3.png" alt="Captura de HexBeat 3" loading="lazy" onerror="this.closest('figure').remove()"></a></figure>
+                <figure><a href="../img/hexbeat-4.png"><img src="../img/hexbeat-4.png" alt="Captura de HexBeat 4" loading="lazy" onerror="this.closest('figure').remove()"></a></figure>
+            </div>
+        </section>
+
+        <section>
+            <h2>Características</h2>
+            <ul class="feature-list">
+                <li><strong>Directo en el navegador:</strong> no requiere instalación.</li>
+                <li><strong>Estética neón:</strong> colores brillantes y efectos de luz hechos con CSS.</li>
+                <li><strong>Tecnologías web:</strong> HTML, CSS y JavaScript, sin motor externo.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Ficha técnica</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3><i class="fas fa-globe"></i> Plataforma</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Navegador web</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Tecnologías</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">HTML</span>
+                        <span class="skill-tag">CSS</span>
+                        <span class="skill-tag">JavaScript</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Probalo</h2>
+            <p class="section-desc">Jugalo gratis desde mi página de Itch.io.</p>
+            <div class="links">
+                <a class="btn pink" target="_blank" rel="noopener" href="https://sirtek.itch.io/hexbeat">Jugar <i class="fas fa-external-link-alt"></i></a>
+                <a class="btn" target="_blank" rel="noopener" href="https://sirtek.itch.io/"><i class="fab fa-itch-io"></i> Mi perfil de Itch.io</a>
+            </div>
+            <a class="btn sm back-link" href="../index.html#juegos"><i class="fas fa-arrow-left"></i> Volver a proyectos</a>
+        </section>
+
+        <footer>
+            <p>◢ Hecho con estilo | © 2026 Siro Martinez ◣</p>
+        </footer>
+    </main>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true"><img alt=""></div>
+
+    <script>
+        const themeBtn = document.getElementById('theme-toggle');
+        const icon = themeBtn.querySelector('i');
+
+        function applyTheme(theme) {
+            document.documentElement.setAttribute('data-theme', theme);
+            icon.className = theme === 'dark' ? 'fas fa-moon' : 'fas fa-sun';
+            try { localStorage.setItem('theme', theme); } catch (e) {}
+        }
+
+        try {
+            const saved = localStorage.getItem('theme');
+            if (saved === 'dark' || saved === 'light') applyTheme(saved);
+        } catch (e) {}
+
+        themeBtn.addEventListener('click', () => {
+            applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+        });
+
+        // Galería: ampliar imagen al hacer clic
+        const lb = document.getElementById('lightbox');
+        const lbImg = lb.querySelector('img');
+        document.querySelectorAll('.gallery a').forEach(a => a.addEventListener('click', e => {
+            e.preventDefault();
+            lbImg.src = a.href;
+            lb.classList.add('open');
+        }));
+        lb.addEventListener('click', () => lb.classList.remove('open'));
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('open'); });
+
+        // Si ninguna captura existe, se oculta la sección completa
+        window.addEventListener('load', () => {
+            const sec = document.getElementById('gallery-section');
+            if (sec && !sec.querySelector('figure')) sec.remove();
+        });
+    </script>
+</body>
+</html>

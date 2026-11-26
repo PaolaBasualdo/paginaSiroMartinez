@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Ecos | Siro Martinez</title>
+    <meta name="description" content="Ecos: juego de plataformas 2D en pixel art para PC, con banda sonora original. Probá la demo en Itch.io.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html#hero" class="nav-logo">SirTek<span>.dev</span></a>
+            <ul class="nav-menu">
+                <li><a href="../index.html#about">Sobre mí</a></li>
+                <li><a href="../index.html#juegos">Juegos</a></li>
+                <li><a href="../index.html#web">Web</a></li>
+                <li><a href="../index.html#contact">Contacto</a></li>
+            </ul>
+            <button id="theme-toggle" class="btn sm pink" aria-label="Cambiar tema">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <main class="container">
+
+        <section class="game-hero">
+            <div>
+                <h1>Ecos</h1>
+                <p>Juego de plataformas en 2D desarrollado para PC, con arte en pixel art y banda sonora original.</p>
+                <div class="card-tags">
+                    <span class="tag-sm">Unity</span>
+                    <span class="tag-sm">C#</span>
+                    <span class="tag-sm">Pixel art</span>
+                    <span class="tag-sm">Plataformas 2D</span>
+                </div>
+                <div class="hero-actions">
+                    <a class="btn pink" target="_blank" rel="noopener" href="https://sirtek.itch.io/ecos">Jugar demo en Itch.io <i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            <!-- IMAGEN PRINCIPAL: guardala en img/1.png (o cambiá el src). Si no existe, se muestra un recuadro con el nombre. -->
+            <img class="game-shot pixel" src="../img/1.png" alt="Captura de Ecos"
+                 onerror="this.outerHTML='<div class=\'game-shot ph\' role=\'img\' aria-label=\'Ecos\'>Ecos</div>'">
+        </section>
+
+        <section>
+            <h2>Sobre el juego</h2>
+            <p class="section-desc">
+                Ecos es un proyecto de plataformas en 2D pensado para PC. Combina mecánicas de plataformeo
+                con una estética pixel art y música compuesta especialmente para el juego.
+            </p>
+        </section>
+
+        <section id="gallery-section">
+            <h2>Capturas</h2>
+            <!-- GALERÍA: guardá las imágenes en img/ como ecos-1.png, ecos-2.png, etc.
+                 Las que no existan se ocultan solas. Para sumar más, copiá una línea <figure> y cambiá el número. -->
+            <div class="gallery">
+                <figure><a href="../img/ecos-1.png"><img class="pixel" src="../img/ecos-1.png" alt="Captura de Ecos 1" loading="lazy" onerror="this.closest('figure').remove()"></a></figure>
+                <figure><a href="../img/ecos-2.png"><img class="pixel" src="../img/ecos-2.png" alt="Captura de Ecos 2" loading="lazy" onerror="this.closest('figure').remove()"></a></figure>
+                <figure><a href="../img/ecos-3.png"><img class="pixel" src="../img/ecos-3.png" alt="Captura de Ecos 3" loading="lazy" onerror="this.closest('figure').remove()"></a></figure>
+                <figure><a href="../img/ecos-4.png"><img class="pixel" src="../img/ecos-4.png" alt="Captura de Ecos 4" loading="lazy" onerror="this.closest('figure').remove()"></a></figure>
+            </div>
+        </section>
+
+        <section>
+            <h2>Características</h2>
+            <ul class="feature-list">
+                <li><strong>Plataformeo 2D:</strong> mecánicas de movimiento y salto pensadas para un control preciso.</li>
+                <li><strong>Pixel art:</strong> sprites y escenarios dibujados a mano.</li>
+                <li><strong>Banda sonora original:</strong> música compuesta para el juego.</li>
+                <li><strong>Diseño de niveles:</strong> niveles diseñados para la demo.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Ficha técnica</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3><i class="fas fa-laptop"></i> Plataforma</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">PC</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-cubes"></i> Motor y lenguaje</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Unity</span>
+                        <span class="skill-tag">C#</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-palette"></i> Mi rol</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Programación</span>
+                        <span class="skill-tag">Pixel art</span>
+                        <span class="skill-tag">Música</span>
+                        <span class="skill-tag">Diseño de niveles</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Probalo</h2>
+            <p class="section-desc">La demo está disponible gratis en mi página de Itch.io.</p>
+            <div class="links">
+                <a class="btn pink" target="_blank" rel="noopener" href="https://sirtek.itch.io/ecos">Jugar demo <i class="fas fa-external-link-alt"></i></a>
+                <a class="btn" target="_blank" rel="noopener" href="https://sirtek.itch.io/"><i class="fab fa-itch-io"></i> Mi perfil de Itch.io</a>
+            </div>
+            <a class="btn sm back-link" href="../index.html#juegos"><i class="fas fa-arrow-left"></i> Volver a proyectos</a>
+        </section>
+
+        <footer>
+            <p>◢ Hecho con estilo | © 2026 Siro Martinez ◣</p>
+        </footer>
+    </main>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true"><img alt=""></div>
+
+    <script>
+        const themeBtn = document.getElementById('theme-toggle');
+        const icon = themeBtn.querySelector('i');
+
+        function applyTheme(theme) {
+            document.documentElement.setAttribute('data-theme', theme);
+            icon.className = theme === 'dark' ? 'fas fa-moon' : 'fas fa-sun';
+            try { localStorage.setItem('theme', theme); } catch (e) {}
+        }
+
+        try {
+            const saved = localStorage.getItem('theme');
+            if (saved === 'dark' || saved === 'light') applyTheme(saved);
+        } catch (e) {}
+
+        themeBtn.addEventListener('click', () => {
+            applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+        });
+
+        // Galería: ampliar imagen al hacer clic
+        const lb = document.getElementById('lightbox');
+        const lbImg = lb.querySelector('img');
+        document.querySelectorAll('.gallery a').forEach(a => a.addEventListener('click', e => {
+            e.preventDefault();
+            lbImg.src = a.href;
+            lb.classList.add('open');
+        }));
+        lb.addEventListener('click', () => lb.classList.remove('open'));
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('open'); });
+
+        // Si ninguna captura existe, se oculta la sección completa
+        window.addEventListener('load', () => {
+            const sec = document.getElementById('gallery-section');
+            if (sec && !sec.querySelector('figure')) sec.remove();
+        });
+    </script>
+</body>
+</html>
